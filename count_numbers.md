@@ -1,6 +1,6 @@
 Python Program to Count Words in a Sentence
 1. Problem statement
-Given a sentence, write a Python program to count the total number of words.
+Given a sentence, write a Python program to count the total number of words. 
 
 Example:
 text = "Python is easy and fun to learn"
